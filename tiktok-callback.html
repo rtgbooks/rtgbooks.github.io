@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connecting TikTok | RTG Books</title><link rel="stylesheet" href="style.css">
+<main style="margin-top:3rem;text-align:center"><h1>Connecting TikTok&hellip;</h1>
+<p>Passing TikTok&rsquo;s answer back to RTG Social Poster on this computer.</p>
+<p id="m" style="color:#6a6350"></p></main>
+<script>
+// RTG Social Poster runs only on the owner's own computer. This page hands TikTok's reply to it and keeps nothing.
+var q=location.search||"";
+if(q){location.replace("http://localhost:8470/api/oauth/tiktok/callback"+q);}
+else{document.getElementById("m").textContent="Nothing to pass on. Start the connection from RTG Social Poster.";}
+</script></html>
