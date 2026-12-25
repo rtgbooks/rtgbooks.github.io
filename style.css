@@ -1,0 +1,4 @@
+body{font:17px/1.6 Georgia,serif;max-width:42rem;margin:3rem auto;padding:0 1.2rem;color:#1c2433;background:#fbf8f1}
+h1,h2{font-family:Georgia,serif;color:#12203a}h1{border-bottom:3px solid #d4a94a;padding-bottom:.3rem}
+a{color:#7a5a14}header{display:flex;align-items:center;gap:1rem}header img{width:72px;height:72px;border-radius:12px}
+footer{margin-top:3rem;font-size:.9rem;color:#5b6475;border-top:1px solid #ddd;padding-top:1rem}
